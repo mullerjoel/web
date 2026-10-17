@@ -2,10 +2,10 @@ package reader
 
 import (
 	"fmt"
+	"github.com/mullerjoel/web/internal/shared"
 	"gopkg.in/yaml.v3"
 	"os"
 	"path/filepath"
-	"web/internal/shared"
 )
 
 func validateItems(items []shared.Item) {

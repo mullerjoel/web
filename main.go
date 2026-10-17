@@ -1,6 +1,6 @@
 package main
 
-import "web/cmd"
+import "github.com/mullerjoel/web/cmd"
 
 func main() {
 	cmd.Execute()

@@ -1,8 +1,8 @@
 package gitclone
 
 import (
+	"github.com/mullerjoel/web/internal/shared"
 	"strings"
-	"web/internal/shared"
 )
 
 type repoRef struct {

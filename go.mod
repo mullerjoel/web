@@ -1,4 +1,4 @@
-module web
+module github.com/mullerjoel/web
 
 go 1.26.5
 

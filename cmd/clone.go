@@ -4,11 +4,11 @@ Copyright © 2026 NAME HERE <EMAIL ADDRESS>
 package cmd
 
 import (
+	"github.com/mullerjoel/web/internal/execute"
+	"github.com/mullerjoel/web/internal/find"
+	"github.com/mullerjoel/web/internal/gitclone"
+	"github.com/mullerjoel/web/internal/reader"
 	"github.com/spf13/cobra"
-	"web/internal/execute"
-	"web/internal/find"
-	"web/internal/gitclone"
-	"web/internal/reader"
 )
 
 var cloneCmd = &cobra.Command{

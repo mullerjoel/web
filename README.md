@@ -31,6 +31,12 @@ Flags:
 
 ## Installation
 
+### Go
+
+```bash
+go install github.com/mullerjoel/web@latest
+```
+
 ### Homebrew
 
 If you use Homebrew, you can install the app via the official cask:
@@ -38,7 +44,6 @@ If you use Homebrew, you can install the app via the official cask:
 ```bash
 brew install --cask mullerjoel/tap/web
 ```
-
 
 ### Other Platforms
 

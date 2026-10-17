@@ -3,10 +3,10 @@ package find
 import (
 	"bytes"
 	"fmt"
+	"github.com/mullerjoel/web/internal/execute"
+	"github.com/mullerjoel/web/internal/shared"
 	"strings"
 	"text/tabwriter"
-	"web/internal/execute"
-	"web/internal/shared"
 )
 
 func renderLines(items []shared.Item) []string {

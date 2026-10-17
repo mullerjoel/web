@@ -3,12 +3,12 @@ package execute
 import (
 	"errors"
 	"fmt"
+	"github.com/mullerjoel/web/internal/shared"
 	"os"
 	"os/exec"
 	"runtime"
 	"slices"
 	"strings"
-	"web/internal/shared"
 )
 
 func RunFzf(lines []string) int {
