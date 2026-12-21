@@ -30,17 +30,21 @@ func runOpen(cmd *cobra.Command, args []string) {
 	}
 
 	items := reader.Read()
-	item := find.FindItem(items)
-	url := item.URL
+	selected := find.FindItem(items)
+
+	urls := make([]string, len(selected))
+	for i, item := range selected {
+		urls[i] = item.URL
+	}
 
 	if openFlag {
-		execute.OpenUrl(url)
+		execute.OpenUrls(urls)
 	}
 	if copyFlag {
-		execute.CopyUrl(url)
+		execute.CopyUrls(urls)
 	}
 	if printFlag {
-		execute.PrintUrl(url)
+		execute.PrintUrls(urls)
 	}
 }
 

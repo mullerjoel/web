@@ -24,14 +24,15 @@ func renderLines(items []shared.Item) []string {
 	return strings.Split(strings.TrimRight(buf.String(), "\n"), "\n")
 }
 
-func FindItem(items []shared.Item) shared.Item {
+func FindItem(items []shared.Item) []shared.Item {
 	lines := renderLines(items)
 	if len(lines) < 1 {
 		shared.ThrowErrorWithMessage("no urls read")
 	}
-	idx := execute.RunFzf(lines)
-	if idx < 0 {
-		shared.ThrowErrorWithMessage("fzf failed")
+
+	var selected []shared.Item
+	for _, i := range execute.RunFzf(lines) {
+		selected = append(selected, items[i])
 	}
-	return items[idx]
+	return selected
 }

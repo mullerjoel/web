@@ -36,17 +36,18 @@ func runClone(cmd *cobra.Command, args []string) {
 		items = gitclone.FilterNoGit(items)
 	}
 
-	item := find.FindItem(items)
-	url := item.Git
+	for _, item := range find.FindItem(items) {
+		url := item.Git
 
-	if autoSsh {
-		url = item.Gitssh
-	}
-	if autoHttps {
-		url = item.GitHttps
-	}
+		if autoSsh {
+			url = item.Gitssh
+		}
+		if autoHttps {
+			url = item.GitHttps
+		}
 
-	execute.CloneRepo(url)
+		execute.CloneRepo(url)
+	}
 }
 
 func init() {
